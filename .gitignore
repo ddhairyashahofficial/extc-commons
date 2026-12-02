@@ -4,6 +4,9 @@ node_modules/
 # VS Code
 .vscode/
 
+# Obsidian local vault settings
+.obsidian/
+
 # OS files
 .DS_Store
 Thumbs.db
@@ -14,3 +17,7 @@ Thumbs.db
 # Temporary files
 temp/
 tmp/
+
+# Other
+folder-structure/
+PRIVACY_REVIW.md
